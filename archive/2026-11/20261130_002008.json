@@ -1,0 +1,866 @@
+{
+  "generated_at": "2026-11-30T00:20:08.627585Z",
+  "activities_signature": "ab5d74cac0842af1",
+  "protocol_version": "11.24",
+  "script_version": "3.95",
+  "athlete": {
+    "id": "i153108",
+    "name": "Giulio Granata"
+  },
+  "readiness": {
+    "decision": "go",
+    "priority": "P3",
+    "confidence": "medium",
+    "signals": {
+      "hrv": "unknown",
+      "rhr": "unknown",
+      "sleep": "unknown",
+      "tsb": "green",
+      "acwr": "green",
+      "ri": "unknown"
+    },
+    "red_count": 0,
+    "reason": "All signals within acceptable range"
+  },
+  "metrics": {
+    "ctl": 92.3,
+    "atl": 83.7,
+    "tsb": 8.6,
+    "ramp_rate": 0.0,
+    "acwr": 0.858,
+    "acute_load_7d": 70.4,
+    "chronic_load_28d": 82.1,
+    "monotony": 2.11,
+    "strain": 1040.2,
+    "weekly_load": 493.0,
+    "recovery_index": null,
+    "hrv_today": null,
+    "hrv_baseline": null,
+    "rhr_today": null,
+    "rhr_baseline": 40.0,
+    "sleep_hours": null
+  },
+  "phase": {
+    "current": "Deload",
+    "confidence": "low",
+    "ctl_slope_per_week": -1.69,
+    "hard_day_density": 0.0,
+    "days_to_next_race": null
+  },
+  "tid": {
+    "28d": {
+      "z1_pct": 10.8,
+      "z2_pct": 86.9,
+      "z3_pct": 2.2,
+      "z1_sec": 13796,
+      "z2_sec": 110769,
+      "z3_sec": 2859,
+      "classification": "Threshold",
+      "pi": -0.563,
+      "window_days": 28
+    },
+    "7d": {
+      "z1_pct": 8.2,
+      "z2_pct": 88.8,
+      "z3_pct": 3.0,
+      "z1_sec": 2461,
+      "z2_sec": 26782,
+      "z3_sec": 910,
+      "classification": "Threshold",
+      "pi": -0.557,
+      "window_days": 7
+    }
+  },
+  "weekly_totals": {
+    "tss": 572,
+    "hours": 8.4,
+    "sessions": 11
+  },
+  "upcoming_events": [],
+  "alerts": [],
+  "recent_activities": [
+    {
+      "id": "i215917268",
+      "date": "2026-11-29",
+      "name": "Zwift - Tempus Fugit in Watopia",
+      "type": "VirtualRide",
+      "duration_sec": 2182,
+      "distance_m": 22283.31,
+      "avg_watts": 154,
+      "np_watts": 157,
+      "avg_hr": 143,
+      "max_hr": 159,
+      "tss": 37,
+      "elevation_m": 38.0,
+      "avg_cadence": 93.55498,
+      "efficiency_factor": 1.097902,
+      "decoupling": null,
+      "intensity_factor": 77.72277,
+      "zone_times": [
+        {
+          "id": "Z1",
+          "secs": 140
+        },
+        {
+          "id": "Z2",
+          "secs": 162
+        },
+        {
+          "id": "Z3",
+          "secs": 1809
+        },
+        {
+          "id": "Z4",
+          "secs": 59
+        },
+        {
+          "id": "Z5",
+          "secs": 8
+        },
+        {
+          "id": "Z6",
+          "secs": 4
+        },
+        {
+          "id": "Z7",
+          "secs": 1
+        },
+        {
+          "id": "SS",
+          "secs": 174
+        }
+      ],
+      "variability_index": 1.0194805,
+      "ctl_snapshot": 92.30656,
+      "atl_snapshot": 83.74372,
+      "hrr": {
+        "start_index": 419,
+        "end_index": 479,
+        "start_time": 419,
+        "end_time": 479,
+        "start_bpm": 153,
+        "end_bpm": 129,
+        "hrr": 24
+      },
+      "calories": 319,
+      "interval_summary": [
+        "1x 5m37s 159w",
+        "1x 2m53s 161w",
+        "1x 15m54s 156w"
+      ]
+    },
+    {
+      "id": "i215914236",
+      "date": "2026-11-29",
+      "name": "Zwift - Group Ride: INC Summer Endurance Ride Series (C)",
+      "type": "VirtualRide",
+      "duration_sec": 714,
+      "distance_m": 7372.29,
+      "avg_watts": 158,
+      "np_watts": 158,
+      "avg_hr": 152,
+      "max_hr": 164,
+      "tss": 12,
+      "elevation_m": 36.0,
+      "avg_cadence": 94.129036,
+      "efficiency_factor": 1.0394737,
+      "decoupling": null,
+      "intensity_factor": 78.21782,
+      "zone_times": [
+        {
+          "id": "Z1",
+          "secs": 27
+        },
+        {
+          "id": "Z2",
+          "secs": 38
+        },
+        {
+          "id": "Z3",
+          "secs": 607
+        },
+        {
+          "id": "Z4",
+          "secs": 36
+        },
+        {
+          "id": "Z5",
+          "secs": 6
+        },
+        {
+          "id": "Z6",
+          "secs": 0
+        },
+        {
+          "id": "Z7",
+          "secs": 0
+        },
+        {
+          "id": "SS",
+          "secs": 51
+        }
+      ],
+      "variability_index": 1.0,
+      "ctl_snapshot": 92.30656,
+      "atl_snapshot": 83.74372,
+      "hrr": {
+        "start_index": 165,
+        "end_index": 225,
+        "start_time": 165,
+        "end_time": 225,
+        "start_bpm": 157,
+        "end_bpm": 146,
+        "hrr": 11
+      },
+      "calories": 108,
+      "interval_summary": [
+        "2x 4m26s 159w"
+      ]
+    },
+    {
+      "id": "i215913368",
+      "date": "2026-11-29",
+      "name": "Zwift - Pacer Group Ride with Coco",
+      "type": "VirtualRide",
+      "duration_sec": 1662,
+      "distance_m": 17018.5,
+      "avg_watts": 164,
+      "np_watts": 166,
+      "avg_hr": 147,
+      "max_hr": 169,
+      "tss": 31,
+      "elevation_m": 79.0,
+      "avg_cadence": 93.723366,
+      "efficiency_factor": 1.1292517,
+      "decoupling": null,
+      "intensity_factor": 82.178215,
+      "zone_times": [
+        {
+          "id": "Z1",
+          "secs": 41
+        },
+        {
+          "id": "Z2",
+          "secs": 181
+        },
+        {
+          "id": "Z3",
+          "secs": 1290
+        },
+        {
+          "id": "Z4",
+          "secs": 65
+        },
+        {
+          "id": "Z5",
+          "secs": 86
+        },
+        {
+          "id": "Z6",
+          "secs": 0
+        },
+        {
+          "id": "Z7",
+          "secs": 0
+        },
+        {
+          "id": "SS",
+          "secs": 396
+        }
+      ],
+      "variability_index": 1.0121951,
+      "ctl_snapshot": 92.30656,
+      "atl_snapshot": 83.74372,
+      "hrr": {
+        "start_index": 912,
+        "end_index": 972,
+        "start_time": 912,
+        "end_time": 972,
+        "start_bpm": 169,
+        "end_bpm": 146,
+        "hrr": 23
+      },
+      "calories": 269,
+      "interval_summary": [
+        "1x 10m11s 158w",
+        "1x 2m 168w",
+        "3x 30s 173w",
+        "3x 30s 218w",
+        "1x 12m32s 160w"
+      ]
+    },
+    {
+      "id": "i215567644",
+      "date": "2026-11-28",
+      "name": "Zwift - Pacer",
+      "type": "VirtualRide",
+      "duration_sec": 3735,
+      "distance_m": 39320.4,
+      "avg_watts": 160,
+      "np_watts": 161,
+      "avg_hr": 141,
+      "max_hr": 156,
+      "tss": 66,
+      "elevation_m": 58.0,
+      "avg_cadence": 93.45038,
+      "efficiency_factor": 1.1418439,
+      "decoupling": null,
+      "intensity_factor": 79.70297,
+      "zone_times": [
+        {
+          "id": "Z1",
+          "secs": 91
+        },
+        {
+          "id": "Z2",
+          "secs": 144
+        },
+        {
+          "id": "Z3",
+          "secs": 3394
+        },
+        {
+          "id": "Z4",
+          "secs": 97
+        },
+        {
+          "id": "Z5",
+          "secs": 5
+        },
+        {
+          "id": "Z6",
+          "secs": 5
+        },
+        {
+          "id": "Z7",
+          "secs": 0
+        },
+        {
+          "id": "SS",
+          "secs": 321
+        }
+      ],
+      "variability_index": 1.00625,
+      "ctl_snapshot": 92.60309,
+      "atl_snapshot": 84.31863,
+      "hrr": {
+        "start_index": 340,
+        "end_index": 400,
+        "start_time": 340,
+        "end_time": 400,
+        "start_bpm": 153,
+        "end_bpm": 141,
+        "hrr": 12
+      },
+      "calories": 571,
+      "interval_summary": [
+        "1x 38s 91w",
+        "5x 5m 163w",
+        "5x 60s 157w",
+        "1x 69s 168w",
+        "1x 30m29s 158w"
+      ]
+    },
+    {
+      "id": "i215560485",
+      "date": "2026-11-28",
+      "name": "Zwift - Warmup 2",
+      "type": "VirtualRide",
+      "duration_sec": 1825,
+      "distance_m": 19816.27,
+      "avg_watts": 169,
+      "np_watts": 171,
+      "avg_hr": 150,
+      "max_hr": 171,
+      "tss": 36,
+      "elevation_m": 32.0,
+      "avg_cadence": 94.56892,
+      "efficiency_factor": 1.14,
+      "decoupling": null,
+      "intensity_factor": 84.653465,
+      "zone_times": [
+        {
+          "id": "Z1",
+          "secs": 46
+        },
+        {
+          "id": "Z2",
+          "secs": 128
+        },
+        {
+          "id": "Z3",
+          "secs": 1449
+        },
+        {
+          "id": "Z4",
+          "secs": 116
+        },
+        {
+          "id": "Z5",
+          "secs": 81
+        },
+        {
+          "id": "Z6",
+          "secs": 6
+        },
+        {
+          "id": "Z7",
+          "secs": 0
+        },
+        {
+          "id": "SS",
+          "secs": 1075
+        }
+      ],
+      "variability_index": 1.0118343,
+      "ctl_snapshot": 92.60309,
+      "atl_snapshot": 84.31863,
+      "hrr": {
+        "start_index": 907,
+        "end_index": 967,
+        "start_time": 907,
+        "end_time": 967,
+        "start_bpm": 169,
+        "end_bpm": 148,
+        "hrr": 21
+      },
+      "calories": 295,
+      "interval_summary": [
+        "1x 10m2s 161w",
+        "1x 2m 164w",
+        "3x 30s 176w",
+        "3x 30s 221w",
+        "1x 15m24s 168w"
+      ]
+    },
+    {
+      "id": "i215193875",
+      "date": "2026-11-27",
+      "name": "Zwift - FF",
+      "type": "VirtualRide",
+      "duration_sec": 2022,
+      "distance_m": 22112.41,
+      "avg_watts": 178,
+      "np_watts": 180,
+      "avg_hr": 156,
+      "max_hr": 174,
+      "tss": 45,
+      "elevation_m": 37.0,
+      "avg_cadence": 97.85885,
+      "efficiency_factor": 1.1538461,
+      "decoupling": null,
+      "intensity_factor": 89.10891,
+      "zone_times": [
+        {
+          "id": "Z1",
+          "secs": 68
+        },
+        {
+          "id": "Z2",
+          "secs": 115
+        },
+        {
+          "id": "Z3",
+          "secs": 905
+        },
+        {
+          "id": "Z4",
+          "secs": 849
+        },
+        {
+          "id": "Z5",
+          "secs": 80
+        },
+        {
+          "id": "Z6",
+          "secs": 4
+        },
+        {
+          "id": "Z7",
+          "secs": 2
+        },
+        {
+          "id": "SS",
+          "secs": 1355
+        }
+      ],
+      "variability_index": 1.011236,
+      "ctl_snapshot": 92.37667,
+      "atl_snapshot": 81.603386,
+      "hrr": {
+        "start_index": 903,
+        "end_index": 963,
+        "start_time": 903,
+        "end_time": 963,
+        "start_bpm": 169,
+        "end_bpm": 154,
+        "hrr": 15
+      },
+      "calories": 342,
+      "interval_summary": [
+        "1x 10m2s 163w",
+        "1x 2m 165w",
+        "2x 30s 177w",
+        "3x 30s 221w",
+        "1x 30s 146w",
+        "1x 18m41s 183w"
+      ]
+    },
+    {
+      "id": "i214788177",
+      "date": "2026-11-26",
+      "name": "Zwift - Workout 4: Alpecin-Premier Tech Team Camp",
+      "type": "VirtualRide",
+      "duration_sec": 3992,
+      "distance_m": 42916.47,
+      "avg_watts": 168,
+      "np_watts": 173,
+      "avg_hr": 149,
+      "max_hr": 173,
+      "tss": 81,
+      "elevation_m": 69.0,
+      "avg_cadence": 93.58543,
+      "efficiency_factor": 1.1610738,
+      "decoupling": null,
+      "intensity_factor": 85.64356,
+      "zone_times": [
+        {
+          "id": "Z1",
+          "secs": 94
+        },
+        {
+          "id": "Z2",
+          "secs": 240
+        },
+        {
+          "id": "Z3",
+          "secs": 3046
+        },
+        {
+          "id": "Z4",
+          "secs": 256
+        },
+        {
+          "id": "Z5",
+          "secs": 109
+        },
+        {
+          "id": "Z6",
+          "secs": 247
+        },
+        {
+          "id": "Z7",
+          "secs": 1
+        },
+        {
+          "id": "SS",
+          "secs": 707
+        }
+      ],
+      "variability_index": 1.0297619,
+      "ctl_snapshot": 93.51822,
+      "atl_snapshot": 87.22438,
+      "hrr": {
+        "start_index": 2455,
+        "end_index": 2515,
+        "start_time": 2455,
+        "end_time": 2515,
+        "start_bpm": 164,
+        "end_bpm": 138,
+        "hrr": 26
+      },
+      "calories": 642,
+      "interval_summary": [
+        "1x 10m22s 154w",
+        "1x 2m 171w",
+        "3x 30s 174w",
+        "3x 30s 224w",
+        "1x 6m35s 163w",
+        "14x 20s 252w",
+        "15x 2m40s 160w"
+      ]
+    },
+    {
+      "id": "i214378116",
+      "date": "2026-11-25",
+      "name": "Zwift",
+      "type": "VirtualRide",
+      "duration_sec": 4905,
+      "distance_m": 51819.99,
+      "avg_watts": 163,
+      "np_watts": 164,
+      "avg_hr": 141,
+      "max_hr": 166,
+      "tss": 90,
+      "elevation_m": 137.0,
+      "avg_cadence": 92.00102,
+      "efficiency_factor": 1.1631205,
+      "decoupling": null,
+      "intensity_factor": 81.18812,
+      "zone_times": [
+        {
+          "id": "Z1",
+          "secs": 80
+        },
+        {
+          "id": "Z2",
+          "secs": 197
+        },
+        {
+          "id": "Z3",
+          "secs": 4337
+        },
+        {
+          "id": "Z4",
+          "secs": 220
+        },
+        {
+          "id": "Z5",
+          "secs": 64
+        },
+        {
+          "id": "Z6",
+          "secs": 7
+        },
+        {
+          "id": "Z7",
+          "secs": 1
+        },
+        {
+          "id": "SS",
+          "secs": 645
+        }
+      ],
+      "variability_index": 1.006135,
+      "ctl_snapshot": 93.81985,
+      "atl_snapshot": 88.18023,
+      "hrr": {
+        "start_index": 912,
+        "end_index": 972,
+        "start_time": 912,
+        "end_time": 972,
+        "start_bpm": 166,
+        "end_bpm": 140,
+        "hrr": 26
+      },
+      "calories": 764,
+      "interval_summary": [
+        "1x 10m9s 155w",
+        "1x 2m 163w",
+        "3x 30s 173w",
+        "3x 30s 220w",
+        "1x 1h6m 162w"
+      ]
+    },
+    {
+      "id": "i213933238",
+      "date": "2026-11-24",
+      "name": "Zwift - Aerobic Sustainability",
+      "type": "VirtualRide",
+      "duration_sec": 4652,
+      "distance_m": 50517.53,
+      "avg_watts": 171,
+      "np_watts": 173,
+      "avg_hr": 150,
+      "max_hr": 171,
+      "tss": 95,
+      "elevation_m": 0.0,
+      "avg_cadence": 93.049355,
+      "efficiency_factor": 1.1533333,
+      "decoupling": null,
+      "intensity_factor": 85.64356,
+      "zone_times": [
+        {
+          "id": "Z1",
+          "secs": 60
+        },
+        {
+          "id": "Z2",
+          "secs": 97
+        },
+        {
+          "id": "Z3",
+          "secs": 3864
+        },
+        {
+          "id": "Z4",
+          "secs": 512
+        },
+        {
+          "id": "Z5",
+          "secs": 97
+        },
+        {
+          "id": "Z6",
+          "secs": 23
+        },
+        {
+          "id": "Z7",
+          "secs": 0
+        },
+        {
+          "id": "SS",
+          "secs": 2628
+        }
+      ],
+      "variability_index": 1.0116959,
+      "ctl_snapshot": 93.91189,
+      "atl_snapshot": 87.90078,
+      "hrr": {
+        "start_index": 3739,
+        "end_index": 3799,
+        "start_time": 3739,
+        "end_time": 3799,
+        "start_bpm": 165,
+        "end_bpm": 140,
+        "hrr": 25
+      },
+      "calories": 761,
+      "interval_summary": [
+        "1x 10m2s 163w",
+        "1x 2m 164w",
+        "3x 30s 177w",
+        "12x 30s 212w",
+        "1x 5m14s 156w",
+        "9x 3m30s 172w",
+        "2x 3m 161w",
+        "1x 15m17s 165w"
+      ]
+    },
+    {
+      "id": "i213505919",
+      "date": "2026-11-23",
+      "name": "Zwift - Group Ride: EVO CC Core Interval Ride [2.5-3.2w/kg avg] (C)",
+      "type": "VirtualRide",
+      "duration_sec": 1526,
+      "distance_m": 15476.46,
+      "avg_watts": 157,
+      "np_watts": 159,
+      "avg_hr": 143,
+      "max_hr": 160,
+      "tss": 26,
+      "elevation_m": 166.0,
+      "avg_cadence": 97.30718,
+      "efficiency_factor": 1.1118882,
+      "decoupling": null,
+      "intensity_factor": 78.71287,
+      "zone_times": [
+        {
+          "id": "Z1",
+          "secs": 142
+        },
+        {
+          "id": "Z2",
+          "secs": 172
+        },
+        {
+          "id": "Z3",
+          "secs": 1016
+        },
+        {
+          "id": "Z4",
+          "secs": 164
+        },
+        {
+          "id": "Z5",
+          "secs": 29
+        },
+        {
+          "id": "Z6",
+          "secs": 4
+        },
+        {
+          "id": "Z7",
+          "secs": 0
+        },
+        {
+          "id": "SS",
+          "secs": 333
+        }
+      ],
+      "variability_index": 1.0127388,
+      "ctl_snapshot": 93.88567,
+      "atl_snapshot": 86.810585,
+      "hrr": null,
+      "calories": 237,
+      "interval_summary": null
+    },
+    {
+      "id": "i213501505",
+      "date": "2026-11-23",
+      "name": "Zwift - Pacer",
+      "type": "VirtualRide",
+      "duration_sec": 2928,
+      "distance_m": 31055.74,
+      "avg_watts": 161,
+      "np_watts": 163,
+      "avg_hr": 149,
+      "max_hr": 169,
+      "tss": 53,
+      "elevation_m": 48.0,
+      "avg_cadence": 95.77448,
+      "efficiency_factor": 1.0939597,
+      "decoupling": null,
+      "intensity_factor": 80.69307,
+      "zone_times": [
+        {
+          "id": "Z1",
+          "secs": 75
+        },
+        {
+          "id": "Z2",
+          "secs": 123
+        },
+        {
+          "id": "Z3",
+          "secs": 2540
+        },
+        {
+          "id": "Z4",
+          "secs": 151
+        },
+        {
+          "id": "Z5",
+          "secs": 40
+        },
+        {
+          "id": "Z6",
+          "secs": 0
+        },
+        {
+          "id": "Z7",
+          "secs": 0
+        },
+        {
+          "id": "SS",
+          "secs": 619
+        }
+      ],
+      "variability_index": 1.0124223,
+      "ctl_snapshot": 93.88567,
+      "atl_snapshot": 86.810585,
+      "hrr": {
+        "start_index": 912,
+        "end_index": 972,
+        "start_time": 912,
+        "end_time": 972,
+        "start_bpm": 169,
+        "end_bpm": 140,
+        "hrr": 29
+      },
+      "calories": 450,
+      "interval_summary": [
+        "1x 10m2s 154w",
+        "3x 2m 164w",
+        "6x 30s 165w",
+        "3x 30s 215w",
+        "1x 9m1s 153w",
+        "4x 90s 159w",
+        "1x 30s 139w",
+        "1x 36s 159w",
+        "1x 7s 165w",
+        "1x 12m3s 163w"
+      ]
+    }
+  ]
+}
