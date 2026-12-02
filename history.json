@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-01T10:55:28.878403Z",
+  "generated_at": "2026-12-02T08:32:41.574662Z",
   "protocol_version": "11.24",
   "days": [
+    {
+      "date": "2026-12-02",
+      "tss": 85.0,
+      "duration_sec": 4340,
+      "sessions": 2,
+      "hrv": null,
+      "rhr": null,
+      "sleep_hours": null,
+      "ctl": 91.59772,
+      "atl": 83.189095,
+      "tsb": null
+    },
     {
       "date": "2026-12-01",
       "tss": 79.0,
@@ -996,18 +1008,6 @@
       "sleep_hours": null,
       "ctl": 108.42041,
       "atl": 115.14671,
-      "tsb": null
-    },
-    {
-      "date": "2026-09-09",
-      "tss": 112.0,
-      "duration_sec": 5554,
-      "sessions": 1,
-      "hrv": null,
-      "rhr": null,
-      "sleep_hours": null,
-      "ctl": 108.09321,
-      "atl": 114.09429,
       "tsb": null
     }
   ]
