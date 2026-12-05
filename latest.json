@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T04:37:47.212734Z",
-  "activities_signature": "27dcfc6363cb1b02",
+  "generated_at": "2026-12-05T13:48:03.604751Z",
+  "activities_signature": "f97aeaf2dece1091",
   "protocol_version": "11.24",
   "script_version": "3.95",
   "athlete": {
@@ -23,16 +23,16 @@
     "reason": "All signals within acceptable range"
   },
   "metrics": {
-    "ctl": 90.7,
-    "atl": 80.3,
-    "tsb": 10.4,
-    "ramp_rate": -1.1,
-    "acwr": 0.82,
-    "acute_load_7d": 67.6,
-    "chronic_load_28d": 82.4,
-    "monotony": 2.16,
-    "strain": 1021.7,
-    "weekly_load": 473.0,
+    "ctl": 90.3,
+    "atl": 79.5,
+    "tsb": 10.9,
+    "ramp_rate": -0.4,
+    "acwr": 0.919,
+    "acute_load_7d": 78.1,
+    "chronic_load_28d": 85.1,
+    "monotony": 5.28,
+    "strain": 2888.2,
+    "weekly_load": 547.0,
     "recovery_index": null,
     "hrv_today": null,
     "hrv_baseline": null,
@@ -43,42 +43,126 @@
   "phase": {
     "current": "Base",
     "confidence": "low",
-    "ctl_slope_per_week": -1.45,
+    "ctl_slope_per_week": -1.5,
     "hard_day_density": 0.0,
     "days_to_next_race": null
   },
   "tid": {
     "28d": {
-      "z1_pct": 8.8,
+      "z1_pct": 8.7,
       "z2_pct": 88.9,
       "z3_pct": 2.4,
-      "z1_sec": 11144,
-      "z2_sec": 113102,
-      "z3_sec": 2996,
+      "z1_sec": 11420,
+      "z2_sec": 116439,
+      "z3_sec": 3120,
       "classification": "Threshold",
-      "pi": -0.624,
+      "pi": -0.629,
       "window_days": 28
     },
     "7d": {
-      "z1_pct": 8.8,
-      "z2_pct": 88.5,
-      "z3_pct": 2.7,
-      "z1_sec": 2649,
-      "z2_sec": 26780,
-      "z3_sec": 816,
+      "z1_pct": 8.6,
+      "z2_pct": 88.6,
+      "z3_pct": 2.8,
+      "z1_sec": 2925,
+      "z2_sec": 30117,
+      "z3_sec": 940,
       "classification": "Threshold",
-      "pi": -0.571,
+      "pi": -0.566,
       "window_days": 7
     }
   },
   "weekly_totals": {
-    "tss": 575,
-    "hours": 8.4,
-    "sessions": 13
+    "tss": 649,
+    "hours": 9.4,
+    "sessions": 14
   },
   "upcoming_events": [],
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "ALARM",
+      "metric": "Monotony",
+      "value": 5.28,
+      "message": "Monotony 5.28 at alarm level (≥2.5). Overuse risk."
+    }
+  ],
   "recent_activities": [
+    {
+      "id": "i218464410",
+      "date": "2026-12-05",
+      "name": "Zwift - Pacer",
+      "type": "VirtualRide",
+      "duration_sec": 3736,
+      "distance_m": 38362.66,
+      "avg_watts": 168,
+      "np_watts": 170,
+      "avg_hr": 137,
+      "max_hr": 169,
+      "tss": 74,
+      "elevation_m": 91.0,
+      "avg_cadence": 94.53242,
+      "efficiency_factor": 1.240876,
+      "decoupling": null,
+      "intensity_factor": 84.15842,
+      "zone_times": [
+        {
+          "id": "Z1",
+          "secs": 93
+        },
+        {
+          "id": "Z2",
+          "secs": 183
+        },
+        {
+          "id": "Z3",
+          "secs": 2841
+        },
+        {
+          "id": "Z4",
+          "secs": 496
+        },
+        {
+          "id": "Z5",
+          "secs": 106
+        },
+        {
+          "id": "Z6",
+          "secs": 15
+        },
+        {
+          "id": "Z7",
+          "secs": 3
+        },
+        {
+          "id": "SS",
+          "secs": 1349
+        }
+      ],
+      "variability_index": 1.0119047,
+      "ctl_snapshot": 90.34755,
+      "atl_snapshot": 79.47131,
+      "hrr": {
+        "start_index": 2484,
+        "end_index": 2544,
+        "start_time": 2493,
+        "end_time": 2553,
+        "start_bpm": 155,
+        "end_bpm": 141,
+        "hrr": 14
+      },
+      "calories": 597,
+      "interval_summary": [
+        "1x 10m2s 158w",
+        "1x 2m 154w",
+        "2x 30s 160w",
+        "4x 30s 209w",
+        "1x 14m24s 157w",
+        "1x 60s 147w",
+        "1x 5m 163w",
+        "1x 51s 156w",
+        "1x 10s 159w",
+        "1x 25m50s 176w"
+      ]
+    },
     {
       "id": "i218051038",
       "date": "2026-12-04",
