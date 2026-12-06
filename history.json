@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:48:03.605097Z",
+  "generated_at": "2026-12-06T02:48:25.970559Z",
   "protocol_version": "11.24",
   "days": [
     {
@@ -996,18 +996,6 @@
       "sleep_hours": null,
       "ctl": 107.164215,
       "atl": 106.864815,
-      "tsb": null
-    },
-    {
-      "date": "2026-09-13",
-      "tss": 109.0,
-      "duration_sec": 6393,
-      "sessions": 1,
-      "hrv": null,
-      "rhr": null,
-      "sleep_hours": null,
-      "ctl": 107.45731,
-      "atl": 108.68684,
       "tsb": null
     }
   ]
