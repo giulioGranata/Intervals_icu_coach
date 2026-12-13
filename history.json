@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-13T02:21:01.837818Z",
+  "generated_at": "2026-12-13T16:28:16.429492Z",
   "protocol_version": "11.24",
   "days": [
+    {
+      "date": "2026-12-13",
+      "tss": 95.0,
+      "duration_sec": 4924,
+      "sessions": 2,
+      "hrv": null,
+      "rhr": null,
+      "sleep_hours": null,
+      "ctl": 88.75646,
+      "atl": 81.418,
+      "tsb": null
+    },
     {
       "date": "2026-12-12",
       "tss": 111.0,
