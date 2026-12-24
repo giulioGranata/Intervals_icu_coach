@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T00:54:29.680651Z",
-  "activities_signature": "a919e2d21919b36d",
+  "generated_at": "2026-12-24T07:06:09.599549Z",
+  "activities_signature": "75c9f5fc50cf00b4",
   "protocol_version": "11.24",
   "script_version": "3.95",
   "athlete": {
@@ -23,16 +23,16 @@
     "reason": "All signals within acceptable range"
   },
   "metrics": {
-    "ctl": 87.6,
-    "atl": 83.9,
-    "tsb": 3.8,
+    "ctl": 87.9,
+    "atl": 85.6,
+    "tsb": 2.2,
     "ramp_rate": 0.0,
-    "acwr": 0.909,
-    "acute_load_7d": 70.6,
-    "chronic_load_28d": 77.7,
-    "monotony": 2.1,
-    "strain": 1037.4,
-    "weekly_load": 494.0,
+    "acwr": 1.04,
+    "acute_load_7d": 84.4,
+    "chronic_load_28d": 81.1,
+    "monotony": 4.7,
+    "strain": 2777.7,
+    "weekly_load": 591.0,
     "recovery_index": null,
     "hrv_today": null,
     "hrv_baseline": null,
@@ -41,44 +41,247 @@
     "sleep_hours": null
   },
   "phase": {
-    "current": "Deload",
+    "current": "Base",
     "confidence": "low",
-    "ctl_slope_per_week": -1.52,
+    "ctl_slope_per_week": -1.41,
     "hard_day_density": 0.0,
     "days_to_next_race": null
   },
   "tid": {
     "28d": {
       "z1_pct": 8.7,
-      "z2_pct": 88.7,
+      "z2_pct": 88.8,
       "z3_pct": 2.5,
-      "z1_sec": 10404,
-      "z2_sec": 105725,
-      "z3_sec": 3009,
+      "z1_sec": 10832,
+      "z2_sec": 110369,
+      "z3_sec": 3083,
       "classification": "Threshold",
-      "pi": -0.61,
+      "pi": -0.611,
       "window_days": 28
     },
     "7d": {
-      "z1_pct": 7.8,
-      "z2_pct": 90.7,
+      "z1_pct": 7.9,
+      "z2_pct": 90.6,
       "z3_pct": 1.5,
-      "z1_sec": 2437,
-      "z2_sec": 28424,
-      "z3_sec": 485,
+      "z1_sec": 2865,
+      "z2_sec": 33068,
+      "z3_sec": 559,
       "classification": "Threshold",
-      "pi": -0.889,
+      "pi": -0.883,
       "window_days": 7
     }
   },
   "weekly_totals": {
-    "tss": 592,
-    "hours": 8.7,
-    "sessions": 13
+    "tss": 689,
+    "hours": 10.1,
+    "sessions": 16
   },
   "upcoming_events": [],
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "ALARM",
+      "metric": "Monotony",
+      "value": 4.7,
+      "message": "Monotony 4.7 at alarm level (≥2.5). Overuse risk."
+    }
+  ],
   "recent_activities": [
+    {
+      "id": "i227119985",
+      "date": "2026-12-24",
+      "name": "Zwift - Group Ride: 3R VOLT Interval Ride [~2.6-3.2 w/kg avg] (C)",
+      "type": "VirtualRide",
+      "duration_sec": 1541,
+      "distance_m": 15631.99,
+      "avg_watts": 171,
+      "np_watts": 173,
+      "avg_hr": 144,
+      "max_hr": 156,
+      "tss": 31,
+      "elevation_m": 112.0,
+      "avg_cadence": 96.43656,
+      "efficiency_factor": 1.2013888,
+      "decoupling": null,
+      "intensity_factor": 85.64356,
+      "zone_times": [
+        {
+          "id": "Z1",
+          "secs": 53
+        },
+        {
+          "id": "Z2",
+          "secs": 124
+        },
+        {
+          "id": "Z3",
+          "secs": 817
+        },
+        {
+          "id": "Z4",
+          "secs": 515
+        },
+        {
+          "id": "Z5",
+          "secs": 29
+        },
+        {
+          "id": "Z6",
+          "secs": 3
+        },
+        {
+          "id": "Z7",
+          "secs": 1
+        },
+        {
+          "id": "SS",
+          "secs": 517
+        }
+      ],
+      "variability_index": 1.0116959,
+      "ctl_snapshot": 87.86726,
+      "atl_snapshot": 85.63887,
+      "hrr": {
+        "start_index": 1133,
+        "end_index": 1193,
+        "start_time": 1133,
+        "end_time": 1193,
+        "start_bpm": 156,
+        "end_bpm": 126,
+        "hrr": 30
+      },
+      "calories": 252,
+      "interval_summary": null
+    },
+    {
+      "id": "i227114058",
+      "date": "2026-12-24",
+      "name": "Zwift - Group Ride: TFC's FESTIVE 500 - 1 Ride",
+      "type": "VirtualRide",
+      "duration_sec": 2690,
+      "distance_m": 28646.63,
+      "avg_watts": 162,
+      "np_watts": 163,
+      "avg_hr": 149,
+      "max_hr": 161,
+      "tss": 49,
+      "elevation_m": 0.0,
+      "avg_cadence": 93.80938,
+      "efficiency_factor": 1.0939597,
+      "decoupling": null,
+      "intensity_factor": 80.69307,
+      "zone_times": [
+        {
+          "id": "Z1",
+          "secs": 48
+        },
+        {
+          "id": "Z2",
+          "secs": 52
+        },
+        {
+          "id": "Z3",
+          "secs": 2454
+        },
+        {
+          "id": "Z4",
+          "secs": 124
+        },
+        {
+          "id": "Z5",
+          "secs": 12
+        },
+        {
+          "id": "Z6",
+          "secs": 1
+        },
+        {
+          "id": "Z7",
+          "secs": 0
+        },
+        {
+          "id": "SS",
+          "secs": 175
+        }
+      ],
+      "variability_index": 1.0061729,
+      "ctl_snapshot": 87.86726,
+      "atl_snapshot": 85.63887,
+      "hrr": {
+        "start_index": 8,
+        "end_index": 68,
+        "start_time": 8,
+        "end_time": 68,
+        "start_bpm": 159,
+        "end_bpm": 143,
+        "hrr": 16
+      },
+      "calories": 418,
+      "interval_summary": null
+    },
+    {
+      "id": "i227107174",
+      "date": "2026-12-24",
+      "name": "Zwift - Pacer Group Ride with Yumi",
+      "type": "VirtualRide",
+      "duration_sec": 912,
+      "distance_m": 9631.53,
+      "avg_watts": 162,
+      "np_watts": 165,
+      "avg_hr": 142,
+      "max_hr": 168,
+      "tss": 17,
+      "elevation_m": 13.0,
+      "avg_cadence": 92.81195,
+      "efficiency_factor": 1.1619718,
+      "decoupling": null,
+      "intensity_factor": 81.68317,
+      "zone_times": [
+        {
+          "id": "Z1",
+          "secs": 43
+        },
+        {
+          "id": "Z2",
+          "secs": 108
+        },
+        {
+          "id": "Z3",
+          "secs": 622
+        },
+        {
+          "id": "Z4",
+          "secs": 112
+        },
+        {
+          "id": "Z5",
+          "secs": 28
+        },
+        {
+          "id": "Z6",
+          "secs": 0
+        },
+        {
+          "id": "Z7",
+          "secs": 0
+        },
+        {
+          "id": "SS",
+          "secs": 181
+        }
+      ],
+      "variability_index": 1.0185186,
+      "ctl_snapshot": 87.86726,
+      "atl_snapshot": 85.63887,
+      "hrr": null,
+      "calories": 142,
+      "interval_summary": [
+        "1x 10m7s 156w",
+        "1x 2m 155w",
+        "3x 30s 165w",
+        "3x 30s 210w",
+        "1x 6s 24w"
+      ]
+    },
     {
       "id": "i226684799",
       "date": "2026-12-23",
