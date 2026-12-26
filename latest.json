@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T06:28:10.364612Z",
-  "activities_signature": "4af0b850ffa5f916",
+  "generated_at": "2026-12-26T13:37:50.706720Z",
+  "activities_signature": "4918e7db1bfda1f3",
   "protocol_version": "11.24",
   "script_version": "3.95",
   "athlete": {
@@ -23,16 +23,16 @@
     "reason": "All signals within acceptable range"
   },
   "metrics": {
-    "ctl": 85.9,
-    "atl": 75.5,
-    "tsb": 10.4,
+    "ctl": 88.0,
+    "atl": 87.5,
+    "tsb": 0.6,
     "ramp_rate": 0.0,
-    "acwr": 0.974,
-    "acute_load_7d": 77.1,
-    "chronic_load_28d": 79.2,
-    "monotony": 3.47,
-    "strain": 1873.8,
-    "weekly_load": 540.0,
+    "acwr": 1.092,
+    "acute_load_7d": 90.0,
+    "chronic_load_28d": 82.4,
+    "monotony": 5.71,
+    "strain": 3597.3,
+    "weekly_load": 630.0,
     "recovery_index": null,
     "hrv_today": null,
     "hrv_baseline": null,
@@ -41,51 +41,123 @@
     "sleep_hours": null
   },
   "phase": {
-    "current": "Deload",
+    "current": "Base",
     "confidence": "low",
-    "ctl_slope_per_week": -1.67,
+    "ctl_slope_per_week": -1.14,
     "hard_day_density": 0.0,
     "days_to_next_race": null
   },
   "tid": {
     "28d": {
-      "z1_pct": 8.7,
-      "z2_pct": 89.0,
+      "z1_pct": 8.6,
+      "z2_pct": 89.2,
       "z3_pct": 2.2,
-      "z1_sec": 10749,
-      "z2_sec": 109398,
-      "z3_sec": 2735,
+      "z1_sec": 10996,
+      "z2_sec": 113994,
+      "z3_sec": 2753,
       "classification": "Threshold",
-      "pi": -0.667,
+      "pi": -0.673,
       "window_days": 28
     },
     "7d": {
-      "z1_pct": 8.4,
-      "z2_pct": 90.1,
-      "z3_pct": 1.5,
-      "z1_sec": 2871,
-      "z2_sec": 30857,
-      "z3_sec": 522,
+      "z1_pct": 8.0,
+      "z2_pct": 90.6,
+      "z3_pct": 1.4,
+      "z1_sec": 3118,
+      "z2_sec": 35453,
+      "z3_sec": 540,
       "classification": "Threshold",
-      "pi": -0.854,
+      "pi": -0.908,
       "window_days": 7
     }
   },
   "weekly_totals": {
-    "tss": 640,
-    "hours": 9.5,
-    "sessions": 16
+    "tss": 730,
+    "hours": 10.9,
+    "sessions": 17
   },
   "upcoming_events": [],
   "alerts": [
     {
       "type": "ALARM",
       "metric": "Monotony",
-      "value": 3.47,
-      "message": "Monotony 3.47 at alarm level (≥2.5). Overuse risk."
+      "value": 5.71,
+      "message": "Monotony 5.71 at alarm level (≥2.5). Overuse risk."
     }
   ],
   "recent_activities": [
+    {
+      "id": "i227872732",
+      "date": "2026-12-26",
+      "name": "Zwift - Group Ride: Hercules - The Fellowship of the Badgerhood (E)",
+      "type": "VirtualRide",
+      "duration_sec": 4860,
+      "distance_m": 52274.02,
+      "avg_watts": 163,
+      "np_watts": 165,
+      "avg_hr": 138,
+      "max_hr": 160,
+      "tss": 90,
+      "elevation_m": 0.0,
+      "avg_cadence": 90.39909,
+      "efficiency_factor": 1.1956521,
+      "decoupling": null,
+      "intensity_factor": 81.68317,
+      "zone_times": [
+        {
+          "id": "Z1",
+          "secs": 146
+        },
+        {
+          "id": "Z2",
+          "secs": 101
+        },
+        {
+          "id": "Z3",
+          "secs": 3984
+        },
+        {
+          "id": "Z4",
+          "secs": 612
+        },
+        {
+          "id": "Z5",
+          "secs": 14
+        },
+        {
+          "id": "Z6",
+          "secs": 4
+        },
+        {
+          "id": "Z7",
+          "secs": 0
+        },
+        {
+          "id": "SS",
+          "secs": 1046
+        }
+      ],
+      "variability_index": 1.01227,
+      "ctl_snapshot": 88.02845,
+      "atl_snapshot": 87.46744,
+      "hrr": {
+        "start_index": 4670,
+        "end_index": 4730,
+        "start_time": 4670,
+        "end_time": 4730,
+        "start_bpm": 159,
+        "end_bpm": 130,
+        "hrr": 29
+      },
+      "calories": 758,
+      "interval_summary": [
+        "3x 7m2s 163w",
+        "1x 4m57s 167w",
+        "1x 3m46s 185w",
+        "1x 14m37s 160w",
+        "1x 5m28s 190w"
+      ]
+    },
     {
       "id": "i227863567",
       "date": "2026-12-26",
@@ -138,8 +210,8 @@
         }
       ],
       "variability_index": 1.0,
-      "ctl_snapshot": 85.9109,
-      "atl_snapshot": 75.48645,
+      "ctl_snapshot": 88.02845,
+      "atl_snapshot": 87.46744,
       "hrr": null,
       "calories": 102,
       "interval_summary": [
@@ -198,8 +270,8 @@
         }
       ],
       "variability_index": 1.018405,
-      "ctl_snapshot": 85.9109,
-      "atl_snapshot": 75.48645,
+      "ctl_snapshot": 88.02845,
+      "atl_snapshot": 87.46744,
       "hrr": null,
       "calories": 141,
       "interval_summary": [
