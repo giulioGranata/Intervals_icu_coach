@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:18:39.596731Z",
+  "generated_at": "2026-12-28T23:54:52.709968Z",
   "activities_signature": "f27d305af3caec8f",
   "protocol_version": "11.24",
   "script_version": "3.95",
@@ -76,7 +76,13 @@
     "hours": 11.4,
     "sessions": 17
   },
-  "upcoming_events": [],
+  "upcoming_events": [
+    {
+      "name": "TEST – Intervals Coach",
+      "date": "2026-12-29",
+      "category": "WORKOUT"
+    }
+  ],
   "alerts": [
     {
       "type": "ALARM",
