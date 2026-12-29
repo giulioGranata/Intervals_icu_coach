@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T06:15:38.392203Z",
-  "activities_signature": "c623e96ff3f7edea",
+  "generated_at": "2026-12-29T15:19:25.052862Z",
+  "activities_signature": "b0bd4a2adc5e1026",
   "protocol_version": "11.24",
   "script_version": "3.95",
   "athlete": {
@@ -23,16 +23,16 @@
     "reason": "All signals within acceptable range"
   },
   "metrics": {
-    "ctl": 87.5,
-    "atl": 83.6,
-    "tsb": 3.9,
-    "ramp_rate": -1.6,
-    "acwr": 1.065,
-    "acute_load_7d": 87.9,
-    "chronic_load_28d": 82.5,
-    "monotony": 2.7,
-    "strain": 1660.5,
-    "weekly_load": 615.0,
+    "ctl": 89.7,
+    "atl": 95.8,
+    "tsb": -6.1,
+    "ramp_rate": 0.0,
+    "acwr": 1.176,
+    "acute_load_7d": 100.9,
+    "chronic_load_28d": 85.8,
+    "monotony": 5.34,
+    "strain": 3770.0,
+    "weekly_load": 706.0,
     "recovery_index": null,
     "hrv_today": null,
     "hrv_baseline": null,
@@ -43,38 +43,38 @@
   "phase": {
     "current": "Base",
     "confidence": "low",
-    "ctl_slope_per_week": -1.06,
+    "ctl_slope_per_week": -0.53,
     "hard_day_density": 0.0,
     "days_to_next_race": null
   },
   "tid": {
     "28d": {
-      "z1_pct": 8.3,
-      "z2_pct": 89.6,
-      "z3_pct": 2.1,
-      "z1_sec": 10574,
-      "z2_sec": 113653,
-      "z3_sec": 2601,
+      "z1_pct": 8.1,
+      "z2_pct": 89.9,
+      "z3_pct": 2.0,
+      "z1_sec": 10652,
+      "z2_sec": 118573,
+      "z3_sec": 2615,
       "classification": "Threshold",
-      "pi": -0.711,
+      "pi": -0.744,
       "window_days": 28
     },
     "7d": {
-      "z1_pct": 7.7,
-      "z2_pct": 91.1,
-      "z3_pct": 1.2,
-      "z1_sec": 2913,
-      "z2_sec": 34432,
-      "z3_sec": 466,
+      "z1_pct": 7.0,
+      "z2_pct": 91.9,
+      "z3_pct": 1.1,
+      "z1_sec": 2991,
+      "z2_sec": 39352,
+      "z3_sec": 480,
       "classification": "Threshold",
-      "pi": -0.994,
+      "pi": -1.077,
       "window_days": 7
     }
   },
   "weekly_totals": {
-    "tss": 700,
-    "hours": 10.5,
-    "sessions": 17
+    "tss": 791,
+    "hours": 11.9,
+    "sessions": 18
   },
   "upcoming_events": [
     {
@@ -87,11 +87,72 @@
     {
       "type": "ALARM",
       "metric": "Monotony",
-      "value": 2.7,
-      "message": "Monotony 2.7 at alarm level (≥2.5). Overuse risk."
+      "value": 5.34,
+      "message": "Monotony 5.34 at alarm level (≥2.5). Overuse risk."
     }
   ],
   "recent_activities": [
+    {
+      "id": "i229217205",
+      "date": "2026-12-29",
+      "name": "Zwift - Group Ride: Oh Fudge! We're doing the Rapha Festive 500 in a day (or 2) (C)",
+      "type": "VirtualRide",
+      "duration_sec": 5011,
+      "distance_m": 57189.19,
+      "avg_watts": 163,
+      "np_watts": 163,
+      "avg_hr": 137,
+      "max_hr": 158,
+      "tss": 91,
+      "elevation_m": 0.0,
+      "avg_cadence": 88.85195,
+      "efficiency_factor": 1.1897811,
+      "decoupling": null,
+      "intensity_factor": 80.69307,
+      "zone_times": [
+        {
+          "id": "Z1",
+          "secs": 37
+        },
+        {
+          "id": "Z2",
+          "secs": 41
+        },
+        {
+          "id": "Z3",
+          "secs": 4642
+        },
+        {
+          "id": "Z4",
+          "secs": 278
+        },
+        {
+          "id": "Z5",
+          "secs": 12
+        },
+        {
+          "id": "Z6",
+          "secs": 2
+        },
+        {
+          "id": "Z7",
+          "secs": 0
+        },
+        {
+          "id": "SS",
+          "secs": 662
+        }
+      ],
+      "variability_index": 1.0,
+      "ctl_snapshot": 89.65262,
+      "atl_snapshot": 95.75187,
+      "hrr": null,
+      "calories": 780,
+      "interval_summary": [
+        "1x 1h7m 162w",
+        "1x 4m28s 183w"
+      ]
+    },
     {
       "id": "i229205730",
       "date": "2026-12-29",
@@ -144,8 +205,8 @@
         }
       ],
       "variability_index": 1.0123457,
-      "ctl_snapshot": 87.51154,
-      "atl_snapshot": 83.63776,
+      "ctl_snapshot": 89.65262,
+      "atl_snapshot": 95.75187,
       "hrr": null,
       "calories": 189,
       "interval_summary": [
